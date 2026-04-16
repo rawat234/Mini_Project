@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fake News Detector</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="hero-card">
+        <div class="hero-copy">
+          <span class="eyebrow">Machine Learning + Full Stack</span>
+          <h1>Fake News Detection Web App</h1>
+          <p>
+            Paste a news article, headline, or social post and the model will estimate whether
+            the content is more likely to be fake or real.
+          </p>
+        </div>
+
+        <form id="news-form" class="detector-panel">
+          <label for="news-text" class="panel-label">News Content</label>
+          <textarea
+            id="news-text"
+            name="news-text"
+            rows="10"
+            placeholder="Paste the news text you want to verify..."
+            required
+          ></textarea>
+
+          <div class="action-row">
+            <button type="submit" id="submit-btn">Check News</button>
+            <button type="button" id="sample-btn" class="secondary-btn">Load Sample</button>
+          </div>
+
+          <section id="result-card" class="result-card hidden" aria-live="polite">
+            <p class="result-label">Prediction</p>
+            <h2 id="prediction-text">Waiting for analysis</h2>
+            <p id="confidence-text" class="confidence-text"></p>
+            <p id="status-text" class="status-text"></p>
+          </section>
+        </form>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
